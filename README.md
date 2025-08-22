@@ -1,70 +1,98 @@
-# Getting Started with Create React App
+# 🏪 Mini Estoque de Produtos
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Uma aplicação completa para gerenciamento de estoque de produtos, desenvolvida com React (frontend) e Spring Boot (backend).
 
-## Available Scripts
+## 🚀 Funcionalidades
 
-In the project directory, you can run:
+- ✅ **Listar produtos** - Visualizar todos os produtos cadastrados
+- ✅ **Cadastrar produto** - Adicionar novos produtos ao estoque
+- ✅ **Editar produto** - Atualizar informações de produtos existentes
+- ✅ **Excluir produto** - Remover produtos do estoque
+- ✅ **Interface responsiva** - Funciona em desktop e mobile
 
-### `npm start`
+## 🛠️ Tecnologias Utilizadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Frontend
+- React 18
+- Axios (para requisições HTTP)
+- CSS3 (estilização responsiva)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Backend
+- Spring Boot 3
+- Spring Data JPA
+- H2 Database (banco em memória)
+- Maven
 
-### `npm test`
+## 📋 Pré-requisitos
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js (versão 14 ou superior)
+- Java 21
+- Maven
 
-### `npm run build`
+## 🏃‍♂️ Como executar
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Backend (API Spring Boot)
+```bash
+cd produtos-api
+./mvnw spring-boot:run
+```
+A API estará disponível em: http://localhost:8080
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 2. Frontend (React)
+```bash
+cd produtos-frontend
+npm install
+npm start
+```
+A aplicação estará disponível em: http://localhost:3000
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📊 Endpoints da API
 
-### `npm run eject`
+- `GET /api/produtos` - Listar todos os produtos
+- `GET /api/produtos/{id}` - Buscar produto por ID
+- `POST /api/produtos` - Criar novo produto
+- `PUT /api/produtos/{id}` - Atualizar produto
+- `DELETE /api/produtos/{id}` - Excluir produto
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📱 Como usar a aplicação
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+1. **Visualizar produtos**: A lista de produtos é carregada automaticamente
+2. **Adicionar produto**: Clique em "Novo Produto" e preencha o formulário
+3. **Editar produto**: Clique em "Editar" na linha do produto desejado
+4. **Excluir produto**: Clique em "Excluir" (será solicitada confirmação)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## �� Layout da aplicação
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+A aplicação possui um design limpo e moderno com:
+- Header com título e botão para adicionar produtos
+- Formulário de cadastro/edição (quando ativo)
+- Tabela responsiva com lista de produtos
+- Botões de ação (editar/excluir) para cada produto
 
-## Learn More
+## 🔧 Estrutura do projeto
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```
+produtos-frontend/
+├── src/
+│   ├── components/
+│   │   ├── ProdutoForm.js    # Formulário de produto
+│   │   └── ProdutoList.js    # Lista de produtos
+│   ├── services/
+│   │   └── api.js            # Serviços da API
+│   ├── App.js                # Componente principal
+│   ├── App.css               # Estilos da aplicação
+│   └── index.js              # Ponto de entrada
+└── package.json
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 💡 Características técnicas
 
-### Code Splitting
+- **Estado gerenciado com React Hooks** (useState, useEffect)
+- **Comunicação com API via Axios**
+- **CORS configurado** para permitir requisições do React
+- **Validação de formulários** com HTML5
+- **Confirmação antes de excluir** produtos
+- **Tratamento de erros** com alertas para o usuário
+- **Loading states** para melhor experiência do usuário
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Desenvolvido com dedicação para demonstrar uma aplicação fullstack completa!
